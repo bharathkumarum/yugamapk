@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============ CHECK THESE 2 LINES BEFORE BUILDING ============ -->
+
+    <!-- Name shown under the app icon on the phone -->
+    <string name="app_name">Yugam CRM</string>
+
+    <!-- Address of your CRM on Hostinger (the subdomain you created).
+         Employees can still change it on the app's first screen. -->
+    <string name="app_url">https://crm.yugamrealestate.com/</string>
+
+    <!-- ============================================================ -->
+</resources>
